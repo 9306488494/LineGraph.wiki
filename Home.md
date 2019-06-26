@@ -3,7 +3,7 @@
 First Step- Implement dependancy 
 
 `	dependencies {`
-	        `implementation 'com.github.9306488494:LineGraph:0.1.1'`
+	        `implementation 'com.github.9306488494:LineGraph:0.1.3'`
 	`}`
 
 Second Step :Implement Maven repository
@@ -26,7 +26,7 @@ Forth step : use the method
 `// for Line Graph`
 `LineG.GValue(val1,val2,val3,val4,val5,graphViewID);`
 `// For Bar Graph`
-`LineG.BarGraph(val1,val2,val3,val4,val5,graphViewid,spacing_betwen_graph,top_color_as_RED);`
+`LineG.BarGraph(val1,val2,val3,val4,val5,graphViewid,spacing_betwen_graph);`
 
 so programe will be ;
 
@@ -49,8 +49,10 @@ so programe will be ;
         `val4="2";`
         `val5="10";`
 
-
+// for Line graph
         `LineG.GValue(val1, val2, val3,val4,val5, graph);`
+// For Bar graph
+        LineG.BarGraph(val1,val2,val3,val4,val5,graph,"50");
 
 
     `}`
