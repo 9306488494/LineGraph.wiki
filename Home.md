@@ -31,31 +31,31 @@ Forth step : use the method
 so programe will be ;
 
 
-`public class Map extends AppCompatActivity {`
-    `String val1,val2,val3,val4,val5;`
-    `private GraphView graph;`
+```public class Map extends AppCompatActivity {```
+    ```String val1,val2,val3,val4,val5;```
+    ```private GraphView graph;```
 
 
 
-    `@Override`
-    `protected void onCreate(@Nullable Bundle savedInstanceState) {`
-        `super.onCreate(savedInstanceState);`
-        `setContentView(R.layout.activity_main);`
-        `graph = (GraphView) findViewById(R.id.graph);`
+    ```@Override```
+    ```protected void onCreate(@Nullable Bundle savedInstanceState) {```
+        ```super.onCreate(savedInstanceState);```
+        ```setContentView(R.layout.activity_main);```
+        ```graph = (GraphView) findViewById(R.id.graph);```
 
-        `val1="5";`
-        `val2="2";`
-        `val3="4";`
-        `val4="2";`
-        `val5="10";`
+        ```val1="5";```
+        ```val2="2";```
+        ```val3="4";```
+        ```val4="2";```
+        ```val5="10";```
 
-// for Line graph
-        `LineG.GValue(val1, val2, val3,val4,val5, graph);`
-// For Bar graph
-        LineG.BarGraph(val1,val2,val3,val4,val5,graph,"50");
+``// for Line graph``
+        ```LineG.GValue(val1, val2, val3,val4,val5, graph);```
+``// For Bar graph``
+        ``LineG.BarGraph(val1,val2,val3,val4,val5,graph,"50");``
 
 
-    `}`
-`}`
+    ```}```
+```}```
 
 
